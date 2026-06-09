@@ -12,7 +12,7 @@ from .serializers import (
     DoctorUserBasicInfoSerializer,
 )
 from core.permissions import IsDoctorOrReadOnly, IsDoctor
-# testing
+# stash apply kyo
 # Key used for caching the basic doctor information list.
 CACHE_KEY_DOCTOR_BASIC_INFO = 'doctor_basic_info_list'
 CACHE_TIMEOUT_SECONDS = 300  # 5 minutes
